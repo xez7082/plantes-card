@@ -11,7 +11,6 @@
 ### Créé par **xez7082**
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
-![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
 Une carte Home Assistant ultra-moderne utilisant le design **Glassmorphism** (effet de verre dépoli) pour suivre la santé de vos plantes. Cette carte est optimisée pour fonctionner exclusivement avec les données issues de l'intégration **OpenPlantbook**.
