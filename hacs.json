@@ -1,5 +1,5 @@
 {
-  "name": "Gestion des Plantes",
+  "name": "Nexus Plantes",
   "content_type": "plugin",
   "render_readme": true,
   "filename": "gestion-plantes-card.js",
