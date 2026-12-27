@@ -8,6 +8,10 @@
 
 *Anciennement « Gestion des Plantes ».*
 
+<img src="img/apercu.jpg" alt="Deux plantes avec humidité, température, engrais et lumière" width="100%" />
+
+*Humidité, température, engrais et lumière de chaque plante, en un coup d’œil. Données de démonstration.*
+
 ### Créé par **xez7082**
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
