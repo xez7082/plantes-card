@@ -1,4 +1,4 @@
-// PLANT CARD PRO v3.4.2 - Badges entièrement configurables via l'éditeur
+// PLANT CARD PRO v3.4.3 - Badges entièrement configurables via l'éditeur
 class PlantCard extends HTMLElement {
   constructor() { super(); this.attachShadow({ mode: "open" }); }
   static getConfigElement() { return document.createElement("plant-card-editor"); }
@@ -173,4 +173,4 @@ class PlantCardEditor extends HTMLElement {
 customElements.define("plant-card", PlantCard);
 customElements.define("plant-card-editor", PlantCardEditor);
 window.customCards = window.customCards || [];
-window.customCards.push({ type: "plant-card", name: "Plant Card Pro" });
+window.customCards.push({ type: "plant-card", name: "Nexus Plantes" });
